@@ -1,11 +1,9 @@
 # Credit Card Risk Threshold Lab
 
 > **Udbhav'26** (Coding Club, IIT Guwahati, hosted on Ovuge) - Finance track. Submissions close Dec 6, 2026, 11:59 PM IST (repo + brief + demo video).
-> This repo starts as README + datasets; the build happens here. Framing and dataset links come from the private workspace [Arinya8/udbhav-2026](https://github.com/Arinya8/udbhav-2026) (`finance/ps6-credit-card-risk-threshold`), collected Dec 4.
 
 
 **Track:** Finance  
-**Official PDF:** [docs/Problem Statements for Udbhav-2026 hackathon.pdf](https://github.com/Arinya8/udbhav-2026/blob/main/docs/Problem%20Statements%20for%20Udbhav-2026%20hackathon.pdf)  
 
 ## Brief (official PDF)
 
@@ -50,4 +48,5 @@ Credit risk
 - ROC and precision-recall curves with a chosen-point marker
 - Compare logistic regression vs a tree model on the same holdout
 - Fairness check by age/gender group and explain top features per account
+
 
